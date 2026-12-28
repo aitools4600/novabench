@@ -1,8 +1,10 @@
-# Novabench Guide — Free PC Benchmark Test for CPU, GPU, RAM and Disk
+<a href="https://novabench.org"><img src="https://novabench.org/favicon.ico" width="96" alt="Novabench"></a>
 
-> Independent Novabench guide: run a free PC benchmark in minutes, understand your score, install safely on Windows, Mac and Linux.
+# Novabench — Free PC Benchmark Test for CPU, GPU, RAM and Disk
 
-**Full guide:** [novabench.org](https://novabench.org)
+>   Novabench  : run a free PC benchmark in minutes, understand your score, install safely on Windows, Mac and Linux.
+
+**Website:** [novabench.org](https://novabench.org)
 
 ## What is Novabench?
 
@@ -44,10 +46,10 @@ No. It has to run on your computer; browser tests cannot measure memory or drive
 
 Heat, battery power, background apps and driver updates are the usual reasons. Run the test three times and keep the middle result.
 
-## Full guide and updates
+## Website and updates
 
-Step-by-step articles, comparisons and troubleshooting live on the guide site: **[https://novabench.org](https://novabench.org)**
+Step-by-step articles, comparisons and troubleshooting live on the website: **[https://novabench.org](https://novabench.org)**
 
-## Disclaimer
+## Notes
 
-Independent guide. Not affiliated with Novabench Inc. Download links on the guide site go straight to the publisher's servers; no files are hosted or altered.
+   .   with Novabench Inc. Download links on the website go straight to the publisher's servers; no files are hosted or altered.
